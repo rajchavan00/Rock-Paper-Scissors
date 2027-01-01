@@ -4,6 +4,14 @@ Play against a computer that looks for patterns in recent moves, or pass the dev
 
 [![Illustration of the game interface](interface-preview.svg)](index.html)
 
+
+## Project brief
+
+- **Objective** — Build a browser game with a two-player mode and a computer opponent.
+- **Why it matters** — A short game makes it easy to experiment with state, feedback and opponent behaviour.
+- **Approach** — Track match wins separately from ties and use recent moves as one input to the computer's choice.
+- **End goal** — Make a full match easy to start, play and finish on one device.
+
 ## Play locally
 
 ```bash
